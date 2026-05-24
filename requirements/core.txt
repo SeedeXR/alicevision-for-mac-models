@@ -1,0 +1,29 @@
+# Core conversion stack — needed by every model in this repo.
+# Pinned to versions verified working with coremltools 9.0 on Apple Silicon
+# (macOS 14+, Python 3.11). Python 3.13+ is NOT supported by coremltools 9.
+#
+# Install:
+#   python3.11 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#
+# Per-model extras live in requirements-{yolo,moge,roma}.txt — install only
+# what you need.
+
+torch==2.5.1
+torchvision==0.20.1
+numpy>=1.26,<3       # coremltools 9 supports numpy 2.x; ultralytics needs >=1.26
+coremltools==9.0
+
+# BiRefNet model code lives in birefnet/<variant>/birefnet.py and depends on:
+timm==1.0.27
+einops==0.8.2
+kornia==0.8.3
+
+# Hugging Face stack — model loading, weight files, ImageNet stats
+transformers==5.9.0
+safetensors==0.7.0
+accelerate==1.13.0
+huggingface_hub>=1.16,<2
+
+# Imaging / IO
+pillow>=10,<13

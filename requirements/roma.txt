@@ -1,0 +1,9 @@
+# TinyRoMa extras — needed only for convert_roma.py / bench_roma.py / validate_roma.py.
+#
+# romatch will pull tiny_roma_v1.pt (from github.com/Parskatt/RoMa) and the
+# XFeat encoder (from github.com/verlab/accelerated_features) into
+# ~/.cache/torch/hub/ on first model construction.
+#
+#   .venv/bin/pip install -r requirements.txt -r requirements-roma.txt
+
+romatch==0.1.2

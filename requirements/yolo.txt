@@ -1,0 +1,6 @@
+# YOLOv8 extras — needed only for convert_yolo.py / bench_yolo.py.
+# Installs the ultralytics package and pulls weights on first model construction.
+#
+#   .venv/bin/pip install -r requirements.txt -r requirements-yolo.txt
+
+ultralytics==8.4.53

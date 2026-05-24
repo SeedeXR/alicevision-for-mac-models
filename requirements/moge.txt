@@ -1,0 +1,8 @@
+# MoGe-2 extras — needed only for convert_moge.py / bench_moge.py / validate_moge.py.
+#
+# The MoGe package isn't on PyPI; install from the upstream GitHub repo.
+# Pinned to the commit verified working with this repo's converter patches.
+#
+#   .venv/bin/pip install -r requirements.txt -r requirements-moge.txt
+
+moge @ git+https://github.com/microsoft/MoGe.git@07444410f1e33f402353b99d6ccd26bd31e469e8
